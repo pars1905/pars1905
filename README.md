@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="mailto:osman_manay@hotmail.com">📧 Email</a> &nbsp;•&nbsp;
-  <a href="https://linkedin.com/in/osman-manay-48b3171ba">💼 LinkedIn</a> &nbsp;•&nbsp;
+  <a href="https://linkedin.com/in/osman-m-48b3171ba">💼 LinkedIn</a> &nbsp;•&nbsp;
   <a href="https://github.com/pars1905">🐙 GitHub</a>
 </p>
 
@@ -17,8 +17,8 @@
 
 Results-driven Applied Economist and Data Analyst with **15+ years of experience** in macroeconomic policy evaluation, quantitative financial modeling, and EU-funded development economics. Currently transitioning into data analytics and AI-driven roles, combining deep domain expertise with modern data science tools.
 
-- 🏛️ Former **Senior Audit & Control Expert** — EU Funds (IPA/IPARD) at TKDK (2018–2026)
-- 🤖 Currently working as **AI Domain Expert (Finance & Legal)** at Mercor
+- 🏛️ Former **Senior Audit & Control Expert** — EU Funds (IPA/IPARD) at TKDK (Feb 2018 – Mar 2026)
+- 🤖 Contract **Regulatory Compliance & Risk Management Expert (Financial Services)** and **General Professional Services Expert** on Mercor's AI trainer network (2026 – present)
 - 📊 Passionate about turning complex datasets into actionable insights
 - 🌍 Specialized in **EU regulatory frameworks**, financial KPIs, and economic policy
 - 💻 Open to **remote data analyst**, **financial analyst** and **applied economics** roles globally
@@ -58,19 +58,21 @@ Results-driven Applied Economist and Data Analyst with **15+ years of experience
 | ✅ [turkey-macro-dashboard](https://github.com/pars1905/turkey-macro-dashboard) | 10-year Turkey macro analysis with ARIMA forecast; 4 geopolitical scenarios show USD/TRY 43–64 range by 2027 under Gulf conflict scenarios | Python · statsmodels · ARIMA |
 | ✅ [eur-tl-forecast-2026-2031](https://github.com/pars1905/eur-tl-forecast-2026-2031) | Forecasted EUR/TL to 74–198 TRY by 2031 using ARIMA+VAR+OLS+Monte Carlo; 5 geopolitical scenarios show 143–159 TRY range | Python · statsmodels · Monte Carlo |
 | ✅ [tarkim-dcf-valuation](https://github.com/pars1905/tarkim-dcf-valuation) | Valued Tarkim (TARKM.IS) at -65/+10 TRY fair value vs 580 TRY market price, identifying ~5,700% overvaluation driven by speculative IPO momentum | Python · yfinance · seaborn |
-| ✅ [tesla-dcf-valuation](https://github.com/pars1905/tesla-dcf-valuation) | Built Tesla DCF model revealing $67 fair value vs $248 market price, showing 73% premium reflects AI/autonomy optionality not captured by fundamentals | Python · pandas · numpy |
+| ✅ [tesla-dcf-valuation](https://github.com/pars1905/tesla-dcf-valuation) | Built Tesla DCF model revealing $67 fair value vs $248 market price, a 73% discount to market that reflects AI/autonomy optionality not captured by fundamentals | Python · pandas · numpy |
 | ✅ [tesla-lbo-analysis](https://github.com/pars1905/tesla-lbo-analysis) | Modeled Tesla LBO generating 32–47% IRR across scenarios, showing PE returns are viable despite 7.8x Debt/EBITDA entry leverage | Python · pandas · numpy |
 | ✅ [financial-volatility-analysis](https://github.com/pars1905/pars1905-financial-volatility-analysis) | Scored 10 BIST blue-chips on 5-tier risk model; BIMAS.IS delivered only positive Sharpe (1.41) in Turkey's 26% risk-free rate environment | Python · pandas · yfinance |
 | ✅ [ai-finance-domain-expert](https://github.com/pars1905/ai-finance-domain-expert) | Evaluated 100+ AI-generated financial responses weekly, identifying critical hallucination patterns in DCF calculations and EU regulatory misstatements | RLHF · AI Evaluation |
 | ✅ [ai-economics-expert-mercor](https://github.com/pars1905/ai-economics-expert-mercor) | Assessed AI economic reasoning quality across macro, FX, and policy domains for confidential enterprise LLM project | RLHF · AI Evaluation |
-| ✅ [ankaeğitim-web-consultancy](https://github.com/pars1905/ankaeğitim-web-consultancy) | Delivered full website + Android APK (v1.0.0) for education advisory firm; structured student placement tracking framework | Web · Android · Analytics |
+| ✅ [ankae-itim-web-consultancy](https://github.com/pars1905/ankae-itim-web-consultancy) | Delivered full website + Android APK (v1.0.0) for education advisory firm; structured student placement tracking framework | Web · Android · Analytics |
+| ✅ [powerbi-analytics-portfolio](https://github.com/pars1905/powerbi-analytics-portfolio) | Source files and auditable outputs for 12 Power BI report drafts: macro indicators, e-commerce, RFM, SQL growth/cohort/basket, A/B tests, CUPED and credit risk. The PBIP files are drafts; opening in Power BI Desktop is not yet verified | Power BI · DAX · SQL · Python |
+| ✅ [house-price-prediction](https://github.com/pars1905/house-price-prediction) | House price prediction on a Kaggle dataset using Ridge regression, XGBoost and PCA | Python · scikit-learn · XGBoost |
 
 ### 🔜 In Progress
 
 | Project | Description | Tools |
 |---|---|---|
-| 🔜 [eu-green-deal-projection](https://github.com/pars1905/eu-green-deal-projection) | Sustainability data analysis with Power BI dashboard — GRI/CSRD frameworks | Python · Power BI |
-| 🔜 [google-da-capstone](https://github.com/pars1905/google-da-capstone) | Google Data Analytics Professional Certificate capstone case study | Python · R · Tableau |
+| 🔜 eu-green-deal-projection | Sustainability data analysis with Power BI dashboard — GRI/CSRD frameworks | Python · Power BI |
+| 🔜 google-da-capstone | Google Data Analytics Professional Certificate capstone case study | Python · R · Tableau |
 
 ---
 
@@ -84,6 +86,7 @@ Results-driven Applied Economist and Data Analyst with **15+ years of experience
 | 🏅 EU Funds Audit & Control Expert | micro1 (AI expert assessment) | Mar 2026 ✅ |
 | 🔵 AI Fluency: Framework & Foundations | Anthropic | 2026 ✅ |
 | 🔵 Claude 101 | Anthropic | 2026 ✅ |
+| 🔵 Introduction to Claude Cowork | Anthropic | 2026 ✅ |
 | 🔵 Enterprise Design Thinking Practitioner | IBM SkillsBuild | Sep 2026 ✅ |
 | 🔵 TryHackMe | TryHackMe | 2026 ✅ |
 | 🟠 Applied AI for Data Analysis | BTK Akademi | 2026 (Expected) |
@@ -97,7 +100,8 @@ Results-driven Applied Economist and Data Analyst with **15+ years of experience
 ## 💼 Professional Background
 
 ```
-2026–Present   AI Domain Expert (Finance & Legal)        Mercor
+2026–Present   Regulatory Compliance & Risk Expert       Mercor (contract)
+2026–Present   General Professional Services Expert   Mercor (contract)
 2026           Web & Mobile Developer · Data Consultant   Anka Eğitim
 2018–2026      Senior Audit & Control Expert              TKDK (EU Funds / IPA / IPARD)
 2015–2018      Data Quality & Control Officer             General Directorate of Highways (KGM)
@@ -108,6 +112,7 @@ Results-driven Applied Economist and Data Analyst with **15+ years of experience
 
 ## 🎓 Education
 
+- **MA, Economics (in progress)** — Bandırma Onyedi Eylül University (re-enrolled Sep 2026)
 - **LLM, Public Law** — Erciyes University (2013)
 - **BA, Economics** — Anadolu University (2008)
 - **BA, International Relations** — Anadolu University (2021)
