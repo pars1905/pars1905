@@ -15,10 +15,10 @@
 
 ## 👨‍💼 About Me
 
-Results-driven Applied Economist and Data Analyst with **15+ years of experience** in macroeconomic policy evaluation, quantitative financial modeling, and EU-funded development economics. Currently transitioning into data analytics and AI-driven roles, combining deep domain expertise with modern data science tools.
+Results-driven Applied Economist and Data Analyst with **15+ years of experience** in research, data quality, audit and EU-funded programme control, with quantitative financial modeling in my own portfolio projects. Currently transitioning into data analytics and AI-driven roles, combining deep domain expertise with modern data science tools.
 
 - 🏛️ Former **Senior Audit & Control Expert** — EU Funds (IPA/IPARD) at TKDK (Feb 2018 – Mar 2026)
-- 🤖 Contract **Regulatory Compliance & Risk Management Expert (Financial Services)** and **General Professional Services Expert** on Mercor's AI trainer network (2026 – present)
+- 🤖 Freelance expert reviewing AI-generated finance and legal answers for accuracy and source support (2026 – present)
 - 📊 Passionate about turning complex datasets into actionable insights
 - 🌍 Specialized in **EU regulatory frameworks**, financial KPIs, and economic policy
 - 💻 Open to **remote data analyst**, **financial analyst** and **applied economics** roles globally
@@ -62,7 +62,6 @@ Results-driven Applied Economist and Data Analyst with **15+ years of experience
 | ✅ [tesla-lbo-analysis](https://github.com/pars1905/tesla-lbo-analysis) | Modeled Tesla LBO generating 32–47% IRR across scenarios, showing PE returns are viable despite 7.8x Debt/EBITDA entry leverage | Python · pandas · numpy |
 | ✅ [financial-volatility-analysis](https://github.com/pars1905/pars1905-financial-volatility-analysis) | Scored 10 BIST blue-chips on 5-tier risk model; BIMAS.IS delivered only positive Sharpe (1.41) in Turkey's 26% risk-free rate environment | Python · pandas · yfinance |
 | ✅ [ai-finance-domain-expert](https://github.com/pars1905/ai-finance-domain-expert) | Evaluated 100+ AI-generated financial responses weekly, identifying critical hallucination patterns in DCF calculations and EU regulatory misstatements | RLHF · AI Evaluation |
-| ✅ [ai-economics-expert-mercor](https://github.com/pars1905/ai-economics-expert-mercor) | Assessed AI economic reasoning quality across macro, FX, and policy domains for confidential enterprise LLM project | RLHF · AI Evaluation |
 | ✅ [ankae-itim-web-consultancy](https://github.com/pars1905/ankae-itim-web-consultancy) | Delivered full website + Android APK (v1.0.0) for education advisory firm; structured student placement tracking framework | Web · Android · Analytics |
 | ✅ [powerbi-analytics-portfolio](https://github.com/pars1905/powerbi-analytics-portfolio) | Source files and auditable outputs for 12 Power BI report drafts: macro indicators, e-commerce, RFM, SQL growth/cohort/basket, A/B tests, CUPED and credit risk. The PBIP files are drafts; opening in Power BI Desktop is not yet verified | Power BI · DAX · SQL · Python |
 | ✅ [house-price-prediction](https://github.com/pars1905/house-price-prediction) | House price prediction on a Kaggle dataset using Ridge regression, XGBoost and PCA | Python · scikit-learn · XGBoost |
@@ -100,8 +99,7 @@ Results-driven Applied Economist and Data Analyst with **15+ years of experience
 ## 💼 Professional Background
 
 ```
-2026–Present   Regulatory Compliance & Risk Expert       Mercor (contract)
-2026–Present   General Professional Services Expert   Mercor (contract)
+2026–Present   AI Evaluation Expert (Finance & Legal)   Freelance
 2026           Web & Mobile Developer · Data Consultant   Anka Eğitim
 2018–2026      Senior Audit & Control Expert              TKDK (EU Funds / IPA / IPARD)
 2015–2018      Data Quality & Control Officer             General Directorate of Highways (KGM)
