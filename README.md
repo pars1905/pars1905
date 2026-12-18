@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:osman_manay@hotmail.com">📧 Email</a> &nbsp;•&nbsp;
+  <a href="mailto:arkiles19@gmail.com">📧 Email</a> &nbsp;•&nbsp;
   <a href="https://linkedin.com/in/osman-m-48b3171ba">💼 LinkedIn</a> &nbsp;•&nbsp;
   <a href="https://github.com/pars1905">🐙 GitHub</a>
 </p>
